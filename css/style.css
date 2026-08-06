@@ -6,21 +6,19 @@ font-family:'Montserrat',sans-serif;
 }
 .logo{
 
-font-size:36px;
+    display:flex;
 
-font-family:'Cormorant Garamond',serif;
+    flex-direction:column;
 
-font-weight:700;
+    color:white;
 
-letter-spacing:4px;
+    font-family:"Cormorant Garamond",serif;
 
-color:white;
+    font-size:48px;
 
-position:relative;
+    letter-spacing:7px;
 
-display:inline-block;
-
-overflow:hidden;
+    font-weight:600;
 
 }
 
@@ -184,13 +182,35 @@ border-bottom:1px solid #2b2b2b;
 
 .logo{
 
-font-size:36px;
+    display:flex;
+    flex-direction:column;
 
-font-weight:bold;
+    justify-content:center;
 
-letter-spacing:4px;
+    color:#fff;
 
-color:white;
+    font-family:"Cormorant Garamond", serif;
+
+    font-size:42px;
+
+    font-weight:600;
+
+    letter-spacing:8px;
+
+    line-height:1.1;
+
+}
+.logo span{
+
+    margin-top:10px;
+
+    font-size:14px;
+
+    color:#c8a44d;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
 
 }
 
@@ -534,7 +554,25 @@ transform:translateY(-2px);
 @media (max-width:768px){
 
 header{
-    padding:20px;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 70px;
+
+    background:rgba(10,10,10,.92);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(212,175,55,.18);
+
 }
 
 header h1{
